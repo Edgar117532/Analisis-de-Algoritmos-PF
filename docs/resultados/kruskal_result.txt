@@ -1,0 +1,6 @@
+MST Kruskal:
+B - C : 1.0
+D - E : 1.0
+A - B : 2.0
+E - F : 2.0
+B - D : 4.0

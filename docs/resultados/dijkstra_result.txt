@@ -1,0 +1,16 @@
+Origen: A
+Distancias:
+A: 0
+B: 2.0
+C: 3.0
+D: 6.0
+E: 7.0
+F: 9.0
+
+Rutas:
+A: A
+B: A -> B
+C: A -> C
+D: A -> B -> D
+E: A -> B -> D -> E
+F: A -> B -> D -> E -> F
